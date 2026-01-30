@@ -35,15 +35,22 @@
 <div align="center">
   <p><i>شاشات التحكم، تسجيل الدخول، والخرائط</i></p>
   <img width="1024" height="1024" alt="Gemini_Generated_Image_mqpo6tmqpo6tmqpo" src="https://github.com/user-attachments/assets/bd770f90-c3e4-4fc8-9a72-f99781c6d74a" />
-![WhatsApp Image 2026-01-30 at 1 43 19 PM](https://github.com/user-attachments/assets/786bd472-6c93-4626-b518-d46a1fea6e8f)
-![WhatsApp Image 2026-01-29 at 12 12 34 PM](https://github.com/user-attachments/assets/8a43e5da-ae0c-49e4-8e89-0c8c39902319)
-![WhatsApp Image 2026-01-30 at 1 43 19 PM (1)](https://github.com/user-attachments/assets/82c44baa-0018-45cd-b703-f2d38297dce1)
-![WhatsApp Image 2026-01-30 at 1 43 20 PM](https://github.com/user-attachments/assets/dec7f951-c1ee-45e3-9c2d-a73691e09470)
-![WhatsApp Image 2026-01-30 at 1 43 20 PM (1)](https://github.com/user-attachments/assets/daa14ab7-a720-4c41-9c96-a73b6c17e7c9)
-![WhatsApp Image 2026-01-30 at 1 43 20 PM (2)](https://github.com/user-attachments/assets/77414260-00fe-4771-9a55-64c552dc7bed)
-![WhatsApp Image 2026-01-29 at 12 12 35 PM](https://github.com/user-attachments/assets/428a42c6-88b6-4ae1-b181-4e86dfc97218)
 
   
-  <img src="رابط_صورة_1" width="250" /> 
-  <img src="رابط_صورة_2" width="250" /> 
-  <img src="رابط_صورة_3" width="25
+  <img src="![WhatsApp Image 2026-01-30 at 1 43 19 PM](https://github.com/user-attachments/assets/934e69e5-8450-4d58-9cda-b2d1ed481a4c)
+" width="250" /> 
+  <img src="![WhatsApp Image 2026-01-29 at 12 12 34 PM](https://github.com/user-attachments/assets/565b41f9-6a66-4b0e-9e5f-4fd8ec77ae46)
+ width="250" /> 
+  <img src="![WhatsApp Image 2026-01-30 at 1 43 19 PM (1)](https://github.com/user-attachments/assets/9945df14-32a6-4365-9055-90a71a612e0f)
+" width="25
+<img src="![WhatsApp Image 2026-01-30 at 1 43 20 PM](https://github.com/user-attachments/assets/96680bf8-be53-4514-be77-8015e7db2e2f)
+" width="25
+
+<img src="![WhatsApp Image 2026-01-30 at 1 43 20 PM (1)](https://github.com/user-attachments/assets/0c164e90-119d-48f7-89c7-b1a623ea0563)
+" width="25
+<img src="![WhatsApp Image 2026-01-30 at 1 43 20 PM (2)](https://github.com/user-attachments/assets/4f5af3de-d22b-4b20-a2c8-8840e67f059a)
+" width="25
+
+<img src="![WhatsApp Image 2026-01-29 at 12 12 35 PM](https://github.com/user-attachments/assets/ead5bad7-2a73-47e3-bb9b-76e3d22c923c)
+" width="25
+<img src="رابط_صورة_3" width="25
